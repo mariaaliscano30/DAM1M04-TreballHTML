@@ -106,3 +106,10 @@ body {
   color: var(--color-acento);
   border-bottom-color: var(--color-acento);
 }
+
+/* Principal */
+
+main {
+  flex: 1;
+  width: 100%;
+}
