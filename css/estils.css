@@ -9,3 +9,9 @@
   --texto-secundario: #a0a8b8;
   --borde-sutil: #262c3a;
 }
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
