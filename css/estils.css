@@ -189,10 +189,12 @@ main {
     border-bottom: 1px solid var(--borde-sutil);
   }
 
+
   .menu-checkbox:checked ~ .main-nav {
     max-height: 320px;
     margin-top: 1rem;
   }
+
 
   .menu-checkbox:checked + .menu-btn span:nth-child(1) {
     transform: translateY(8px) rotate(45deg);
@@ -202,5 +204,18 @@ main {
   }
   .menu-checkbox:checked + .menu-btn span:nth-child(3) {
     transform: translateY(-8px) rotate(-45deg);
+  }
+
+  .site-footer {
+    flex-direction: column;
+    align-items: flex-end;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }
