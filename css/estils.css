@@ -52,3 +52,8 @@ body {
   letter-spacing: 2px;
   text-transform: uppercase;
 }
+
+.logo-simbolo {
+  color: var(--color-acento);
+  font-size: 1.6rem;
+}
