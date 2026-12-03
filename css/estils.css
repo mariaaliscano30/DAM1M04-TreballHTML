@@ -27,6 +27,8 @@ body {
   overflow-x: hidden;
 }
 
+/* Header Styles */
+
 .site-header {
   background-color: rgba(11, 13, 16, 0.95);
   border-bottom: 1px solid var(--borde-sutil);
@@ -56,4 +58,10 @@ body {
 .logo-simbolo {
   color: var(--color-acento);
   font-size: 1.6rem;
+}
+
+/* Navigation Styles */
+
+.menu-checkbox {
+  display: none;
 }
