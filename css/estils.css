@@ -189,4 +189,8 @@ main {
     border-bottom: 1px solid var(--borde-sutil);
   }
 
+  .menu-checkbox:checked ~ .main-nav {
+    max-height: 320px;
+    margin-top: 1rem;
+  }
 }
