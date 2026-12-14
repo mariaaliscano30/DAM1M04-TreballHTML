@@ -135,3 +135,24 @@
     line-height: 1.9;
     margin-bottom: 18px;
 }
+
+.section-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 35px;
+    margin-bottom: 45px;
+}
+
+.section-top h2 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(2.4rem, 5vw, 4.2rem);
+    line-height: 1.04;
+}
+
+.section-sub {
+    max-width: 360px;
+    color: var(--texto-secundario);
+    line-height: 1.8;
+    font-size: 0.9rem;
+}
