@@ -156,3 +156,82 @@
     line-height: 1.8;
     font-size: 0.9rem;
 }
+
+.carousel-section {
+    padding: 95px 8%;
+    background-color: var(--bg-secundario);
+    border-top: 1px solid var(--borde-sutil);
+    border-bottom: 1px solid var(--borde-sutil);
+}
+
+.css-carousel {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.css-carousel input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.carousel-viewport {
+    width: 100%;
+    overflow: hidden;
+    border: 1px solid var(--borde-sutil);
+    background-color: var(--bg-principal);
+    box-shadow: var(--sombra-cian);
+}
+
+.carousel-track {
+    display: flex;
+    width: 400%;
+    transition: transform 0.65s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.carousel-slide {
+    width: 25%;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    padding: 32px;
+}
+
+.carousel-slide img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border: 1px solid var(--borde-sutil);
+    flex-shrink: 0;
+    transition: transform 0.5s ease;
+}
+
+.carousel-slide:hover img {
+    transform: scale(1.03);
+}
+
+.slide-caption {
+    flex: 1;
+}
+
+.slide-year {
+    display: inline-block;
+    color: var(--color-acento);
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.slide-caption h3 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+    line-height: 1.15;
+    margin-bottom: 14px;
+}
+
+.slide-caption p {
+    color: var(--texto-secundario);
+    line-height: 1.85;
+    font-size: 0.95rem;
+}
