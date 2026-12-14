@@ -354,3 +354,12 @@
     transform: none;
     color: #FB7185;
 }
+
+
+#concerts-upcoming:checked ~ .concerts-list .soldout {
+    display: none;
+}
+
+#concerts-soldout:checked ~ .concerts-list .upcoming {
+    display: none;
+}
