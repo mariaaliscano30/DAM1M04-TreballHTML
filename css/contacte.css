@@ -236,3 +236,20 @@ act-hero {
 .form-group textarea:valid + .validation-msg {
     color: #34D399;
 }
+
+.form-group input:not(:placeholder-shown):invalid,
+.form-group textarea:not(:placeholder-shown):invalid,
+.form-group input:user-invalid,
+.form-group select:user-invalid,
+.form-group textarea:user-invalid {
+    border-color: #F43F5E;
+    background-color: rgba(244, 63, 94, 0.08);
+}
+
+.form-group input:not(:placeholder-shown):invalid + .validation-msg,
+.form-group textarea:not(:placeholder-shown):invalid + .validation-msg,
+.form-group input:user-invalid + .validation-msg,
+.form-group select:user-invalid + .validation-msg,
+.form-group textarea:user-invalid + .validation-msg {
+    color: #FB7185;
+}
