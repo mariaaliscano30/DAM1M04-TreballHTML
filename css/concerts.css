@@ -156,3 +156,46 @@
     line-height: 1.8;
     font-size: 0.9rem;
 }
+
+.tour-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.tour-controls input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.tour-controls label {
+    display: inline-block;
+    padding: 12px 22px;
+    border: 1px solid var(--borde-sutil);
+    color: var(--texto-secundario);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.25s ease;
+}
+
+.tour-controls label:hover {
+    border-color: var(--color-acento);
+    color: var(--color-acento);
+    transform: translateY(-2px);
+}
+
+.tour-controls input[type="radio"]:focus-visible + label {
+    outline: 3px solid var(--color-acento);
+    outline-offset: 3px;
+}
+
+#concerts-all:checked + label,
+#concerts-upcoming:checked + label,
+#concerts-soldout:checked + label {
+    background-color: var(--color-acento);
+    border-color: var(--color-acento);
+    color: var(--bg-principal);
+}
