@@ -8,28 +8,229 @@
    </head>
 <body>
     <header class="site-header">
-    <a href="historia.html" class="logo">
-      <span class="logo-simbolo">★</span> Billie Eilish
-    </a>
+        <a href="index.html" class="logo">
+            <span class="logo-simbolo">★</span> Billie Eilish
+        </a>
 
-    <input type="checkbox" id="menu-toggle" class="menu-checkbox" aria-label="Obrir menú">
-    <label for="menu-toggle" class="menu-btn">
-      <span></span>
-      <span></span>
-      <span></span>
-    </label>
+        <input type="checkbox" id="menu-toggle" class="menu-checkbox" aria-label="Abrir menú">
+        <label for="menu-toggle" class="menu-btn" aria-label="Abrir o cerrar menú">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
 
-    <nav class="main-nav">
-      <a href="index.html" class="active">Inici</a>
-      <a href="musica.html">Música</a>
-      <a href="historia.html">Historia</a>
-      <a href="concerts.html">Conciertos</a>
-      <a href="contacte.html">Contacto</a>
-    </nav>
-  </header>
-  <main>
-    
-  </main>
+        <nav class="main-nav" aria-label="Navegación principal">
+            <a href="index.html">Inicio</a>
+            <a href="musica.html">Música</a>
+            <a href="historia.html" class="active">Historia</a>
+            <a href="concerts.html">Conciertos</a>
+            <a href="contacte.html">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="history-hero">
+            <div class="history-hero-content">
+                <p class="history-eyebrow">ORIGEN Y TRAYECTORIA</p>
+                <h1>SU HISTORIA<span>.</span></h1>
+                <p class="history-intro">
+                    Desde grabar canciones en una pequeña habitación de Highland Park
+                    junto a su hermano Finneas hasta redefinir el pop contemporáneo y
+                    hacer historia en los premios Grammy y los Óscar.
+                </p>
+                <a class="history-hero-link" href="#trayectoria">EXPLORAR LÍNEA TEMPORAL <span>↓</span></a>
+            </div>
+            <div class="history-hero-decoration" aria-hidden="true">2015</div>
+        </section>
+        <section class="origin-section">
+            <div class="origin-media">
+                <img src="img/billie-hero.jpg" alt="Billie Eilish retrato artístico">
+                <span class="origin-badge">HIGHLAND PARK · LOS ÁNGELES</span>
+            </div>
+
+            <div class="origin-text">
+                <p class="history-eyebrow">01 / LOS INICIOS</p>
+                <h2>Un sonido nacido <span>en casa.</span></h2>
+                <p>
+                    Nacida el 18 de diciembre de 2001 en Los Ángeles, Billie Eilish Pirate Baird O'Connell
+                    creció en una familia de artistas. Educada en casa, comenzó a cantar en el coro
+                    infantil de Los Ángeles a los ocho años y a componer sus propias canciones a los once.
+                </p>
+                <p>
+                    En octubre de 2015, grabó <strong>"Ocean Eyes"</strong>, una canción escrita y producida
+                    por su hermano Finneas O'Connell originalmente para su banda. Al subirla a SoundCloud,
+                    el tema se volvió viral de la noche a la mañana, marcando el inicio de una colaboración
+                    creativa inseparable que cambiaría las reglas de la industria musical.
+                </p>
+            </div>
+        </section>
+        <section class="carousel-section" id="galeria">
+            <div class="section-top">
+                <div>
+                    <p class="history-eyebrow">02 / ERAS VISUALES</p>
+                    <h2>Evolución estética<span>.</span></h2>
+                </div>
+                <p class="section-sub">
+                    Navega por las diferentes etapas visuales y sonoras que han marcado cada
+                    capítulo de su carrera.
+                </p>
+            </div>
+
+            <div class="css-carousel">
+                <input type="radio" name="era-slider" id="slide-1" checked>
+                <input type="radio" name="era-slider" id="slide-2">
+                <input type="radio" name="era-slider" id="slide-3">
+                <input type="radio" name="era-slider" id="slide-4">
+
+                <div class="carousel-viewport">
+                    <div class="carousel-track">
+                        <article class="carousel-slide">
+                            <img src="img/dont-smile-at-me.jpeg" alt="Etapa Don't Smile at Me 2017">
+                            <div class="slide-caption">
+                                <span class="slide-year">ERA 01 · 2017</span>
+                                <h3>Don't Smile at Me</h3>
+                                <p>Estética urbana, colores primarios intensos y letras introspectivas que conectaron con toda una generación.</p>
+                            </div>
+                        </article>
+                        <article class="carousel-slide">
+                            <img src="img/when-we-all-fall-asleep.jpg" alt="Etapa When We All Fall Asleep 2019">
+                            <div class="slide-caption">
+                                <span class="slide-year">ERA 02 · 2019</span>
+                                <h3>When We All Fall Asleep, Where Do We Go?</h3>
+                                <p>Atmósferas nocturnas, terror psicológico y producción minimalista que arrasó con cinco premios Grammy en una sola noche.</p>
+                            </div>
+                        </article>
+                        <article class="carousel-slide">
+                            <img src="img/happier-than-ever.jpeg" alt="Etapa Happier Than Ever 2021">
+                            <div class="slide-caption">
+                                <span class="slide-year">ERA 03 · 2021</span>
+                                <h3>Happier Than Ever</h3>
+                                <p>Un giro hacia el cine clásico de Hollywood con tonos cálidos, vulnerabilidad emocional y crescendos de rock alternativo.</p>
+                            </div>
+                        </article>
+
+                        <!-- Slide 4 -->
+                        <article class="carousel-slide">
+                            <img src="img/album-hit-me-hard-and-soft.jpg" alt="Etapa Hit Me Hard and Soft 2024">
+                            <div class="slide-caption">
+                                <span class="slide-year">ERA 04 · 2024</span>
+                                <h3>Hit Me Hard and Soft</h3>
+                                <p>Profundidad oceánica, cohesión sin sencillos previos y una madurez vocal y sinfónica sin precedentes.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <div class="carousel-nav">
+                    <label for="slide-1" class="carousel-dot">01 · 2017</label>
+                    <label for="slide-2" class="carousel-dot">02 · 2019</label>
+                    <label for="slide-3" class="carousel-dot">03 · 2021</label>
+                    <label for="slide-4" class="carousel-dot">04 · 2024</label>
+                </div>
+            </div>
+        </section>
+        <section class="timeline-section" id="trayectoria">
+            <div class="section-top">
+                <div>
+                    <p class="history-eyebrow">03 / CRONOLOGÍA</p>
+                    <h2>Línea temporal<span>.</span></h2>
+                </div>
+                <p class="section-sub">
+                    Los hitos fundamentales que transformaron a una adolescente de 13 años
+                    en un icono musical global.
+                </p>
+            </div>
+
+            <div class="timeline">
+                <article class="timeline-item">
+                    <div class="timeline-marker">
+                        <span class="timeline-year">2015</span>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-img">
+                            <img src="img/billie-hero.jpg" alt="Lanzamiento de Ocean Eyes en 2015">
+                        </div>
+                        <div class="timeline-body">
+                            <h3>El fenómeno viral de "Ocean Eyes"</h3>
+                            <p>
+                                Subida inicialmente a SoundCloud para su profesora de danza, la canción
+                                acumula millones de reproducciones en semanas y llama la atención de
+                                Interscope Records.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+                <article class="timeline-item">
+                    <div class="timeline-marker">
+                        <span class="timeline-year">2017</span>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-img">
+                            <img src="img/dont-smile-at-me.jpeg" alt="EP Don't Smile at Me en 2017">
+                        </div>
+                        <div class="timeline-body">
+                            <h3>Debut con "Don't Smile at Me"</h3>
+                            <p>
+                                Publica su primer EP con temas como "Bellyache" y "Idontwannabeyouanymore",
+                                permaneciendo durante más de un año en la lista Billboard 200.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+                <article class="timeline-item">
+                    <div class="timeline-marker">
+                        <span class="timeline-year">2019</span>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-img">
+                            <img src="img/when-we-all-fall-asleep.jpg" alt="Álbum debut en 2019">
+                        </div>
+                        <div class="timeline-body">
+                            <h3>Récord histórico en los Premios Grammy</h3>
+                            <p>
+                                Con su álbum debut y el éxito mundial "Bad Guy", se convierte en la artista
+                                más joven de la historia en ganar las cuatro categorías principales de los
+                                Grammy en la misma edición.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+                <article class="timeline-item">
+                    <div class="timeline-marker">
+                        <span class="timeline-year">2021</span>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-img">
+                            <img src="img/happier-than-ever.jpeg" alt="Happier Than Ever en 2021">
+                        </div>
+                        <div class="timeline-body">
+                            <h3>"Happier Than Ever" y primer Óscar</h3>
+                            <p>
+                                Lanza su segundo álbum de estudio, encabeza el festival de Glastonbury y gana
+                                su primer Premio Óscar por el tema principal de James Bond, "No Time to Die".
+                            </p>
+                        </div>
+                    </div>
+                </article>
+                <article class="timeline-item">
+                    <div class="timeline-marker">
+                        <span class="timeline-year">2024</span>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-img">
+                            <img src="img/album-hit-me-hard-and-soft.jpg" alt="Hit Me Hard and Soft en 2024">
+                        </div>
+                        <div class="timeline-body">
+                            <h3>Segundo Óscar y "Hit Me Hard and Soft"</h3>
+                            <p>
+                                Con "What Was I Made For?" se convierte en la persona más joven en ganar dos
+                                premios Óscar, y meses después publica su aclamado tercer álbum de estudio.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
     <footer class="site-footer">
     <div class="social-links">
       <a href="https://www.instagram.com/billieeilish/" target="_blank" rel="noopener" aria-label="Instagram">
