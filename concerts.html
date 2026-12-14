@@ -5,30 +5,172 @@
        <meta name="viewport" content="width=device-width, initial-scale=1.0">
        <title>Billie Eilish | Web Oficial</title>
        <link rel="stylesheet" href="css/estils.css">
+       <link rel="stylesheet" href="css/concerts.css">
    </head>
 <body>
     <header class="site-header">
-    <a href="concerts.html" class="logo">
-      <span class="logo-simbolo">★</span> Billie Eilish
-    </a>
+        <a href="index.html" class="logo">
+            <span class="logo-simbolo">★</span> Billie Eilish
+        </a>
 
-    <input type="checkbox" id="menu-toggle" class="menu-checkbox" aria-label="Obrir menú">
-    <label for="menu-toggle" class="menu-btn">
-      <span></span>
-      <span></span>
-      <span></span>
-    </label>
+        <input type="checkbox" id="menu-toggle" class="menu-checkbox" aria-label="Abrir menú">
+        <label for="menu-toggle" class="menu-btn" aria-label="Abrir o cerrar menú">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
 
-    <nav class="main-nav">
-      <a href="index.html" class="active">Inici</a>
-      <a href="musica.html">Música</a>
-      <a href="historia.html">Historia</a>
-      <a href="concerts.html">Conciertos</a>
-      <a href="contacte.html">Contacto</a>
-    </nav>
-  </header>
+        <nav class="main-nav" aria-label="Navegación principal">
+            <a href="index.html">Inicio</a>
+            <a href="musica.html">Música</a>
+            <a href="historia.html">Historia</a>
+            <a href="concerts.html" class="active">Conciertos</a>
+            <a href="contacte.html">Contacto</a>
+        </nav>
+    </header>
   <main>
-    
+    <section class="concerts-hero">
+            <div class="concerts-hero-content">
+                <div class="tour-status-bar">
+                    <input type="checkbox" id="tour-pulse-toggle" class="pulse-checkbox" checked>
+                    <label for="tour-pulse-toggle" class="tour-badge" title="Haz clic para pausar o reanudar la animación">
+                        <span class="pulse-dot"></span>
+                        HIT ME HARD AND SOFT · WORLD TOUR
+                    </label>
+                </div>
+                <h1>EN DIRECTO<span>.</span></h1>
+                <p class="concerts-intro">
+                    Vive la experiencia inmersiva del escenario 360°. Consulta las próximas
+                    fechas internacionales, recintos y disponibilidad de entradas.
+                </p>
+                <a class="concerts-hero-link" href="#fechas">VER FECHAS DE LA GIRA <span>↓</span></a>
+            </div>
+
+            <div class="concerts-hero-decoration" aria-hidden="true">TOUR</div>
+        </section>
+        <section class="tour-section" id="fechas">
+            <div class="tour-heading">
+                <div>
+                    <p class="tour-eyebrow">CALENDARIO OFICIAL</p>
+                    <h2>Próximos conciertos<span>.</span></h2>
+                </div>
+                <p class="tour-description">
+                    Filtra por disponibilidad para encontrar entradas activas o revisar
+                    las fechas que ya han colgado el cartel de completo.
+                </p>
+            </div>
+            <div class="tour-controls">
+                <input type="radio" name="tour-filter" id="concerts-all" checked>
+                <label for="concerts-all">Todos (6)</label>
+
+                <input type="radio" name="tour-filter" id="concerts-upcoming">
+                <label for="concerts-upcoming">Próximos disponibles (4)</label>
+
+                <input type="radio" name="tour-filter" id="concerts-soldout">
+                <label for="concerts-soldout">Agotados (2)</label>
+                <div class="concerts-list">
+                <article class="concert-card upcoming">
+                        <div class="concert-date">
+                            <span class="date-day">14</span>
+                            <span class="date-month">JUN 2026</span>
+                        </div>
+                        <div class="concert-info">
+                            <span class="concert-status available">ENTRADAS DISPONIBLES</span>
+                            <h3>Barcelona, España</h3>
+                            <p class="concert-venue">Palau Sant Jordi</p>
+                        </div>
+                        <div class="concert-action">
+                            <a href="contacte.html" class="btn-ticket">COMPRAR ENTRADAS <span>↗</span></a>
+                        </div>
+                    </article>
+                    <article class="concert-card soldout">
+                        <div class="concert-date">
+                            <span class="date-day">18</span>
+                            <span class="date-month">JUN 2026</span>
+                        </div>
+                        <div class="concert-info">
+                            <span class="concert-status sold">AGOTADO · SOLD OUT</span>
+                            <h3>Madrid, España</h3>
+                            <p class="concert-venue">Movistar Arena</p>
+                        </div>
+                        <div class="concert-action">
+                            <span class="btn-ticket disabled" aria-disabled="true">ENTRADAS AGOTADAS</span>
+                        </div>
+                    </article>
+                    <article class="concert-card upcoming">
+                        <div class="concert-date">
+                            <span class="date-day">24</span>
+                            <span class="date-month">JUN 2026</span>
+                        </div>
+                        <div class="concert-info">
+                            <span class="concert-status available">ÚLTIMAS ENTRADAS</span>
+                            <h3>París, Francia</h3>
+                            <p class="concert-venue">Accor Arena</p>
+                        </div>
+                        <div class="concert-action">
+                            <a href="contacte.html" class="btn-ticket">COMPRAR ENTRADAS <span>↗</span></a>
+                        </div>
+                    </article>
+                    <article class="concert-card soldout">
+                        <div class="concert-date">
+                            <span class="date-day">02</span>
+                            <span class="date-month">JUL 2026</span>
+                        </div>
+                        <div class="concert-info">
+                            <span class="concert-status sold">AGOTADO · SOLD OUT</span>
+                            <h3>Londres, Reino Unido</h3>
+                            <p class="concert-venue">The O2 Arena</p>
+                        </div>
+                        <div class="concert-action">
+                            <span class="btn-ticket disabled" aria-disabled="true">ENTRADAS AGOTADAS</span>
+                        </div>
+                    </article>
+                    <article class="concert-card upcoming">
+                        <div class="concert-date">
+                            <span class="date-day">11</span>
+                            <span class="date-month">JUL 2026</span>
+                        </div>
+                        <div class="concert-info">
+                            <span class="concert-status available">ENTRADAS DISPONIBLES</span>
+                            <h3>Berlín, Alemania</h3>
+                            <p class="concert-venue">Uber Arena</p>
+                        </div>
+                        <div class="concert-action">
+                            <a href="contacte.html" class="btn-ticket">COMPRAR ENTRADAS <span>↗</span></a>
+                        </div>
+                    </article>
+                    <article class="concert-card upcoming">
+                        <div class="concert-date">
+                            <span class="date-day">19</span>
+                            <span class="date-month">JUL 2026</span>
+                        </div>
+                        <div class="concert-info">
+                            <span class="concert-status available">ENTRADAS DISPONIBLES</span>
+                            <h3>Ámsterdam, Países Bajos</h3>
+                            <p class="concert-venue">Ziggo Dome</p>
+                        </div>
+                        <div class="concert-action">
+                            <a href="contacte.html" class="btn-ticket">COMPRAR ENTRADAS <span>↗</span></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="tour-vip-banner">
+            <div class="vip-content">
+                <p class="tour-eyebrow">SOSTENIBILIDAD Y EXPERIENCIA</p>
+                <h2>Eco-Villages y entradas responsables<span>.</span></h2>
+                <p>
+                    Cada parada de la gira incluye espacios dedicados a la acción climática
+                    y puntos de hidratación reutilizables en colaboración con REVERB.
+                </p>
+                <a href="contacte.html" class="vip-link">CONSULTAR INFORMACIÓN DE ACCESO ↗</a>
+            </div>
+        </section>
+
+
+
+
   </main>
     <footer class="site-footer">
     <div class="social-links">

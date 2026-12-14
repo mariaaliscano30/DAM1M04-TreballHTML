@@ -1,0 +1,353 @@
+/* Página Contacto - contacte.css */
+
+.contact-hero {
+    position: relative;
+    min-height: 400px;
+    padding: 95px 8%;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 80% 30%, var(--bg-terciario) 0%, var(--bg-secundario) 38%, var(--bg-principal) 78%);
+    border-bottom: 1px solid var(--borde-sutil);
+}
+
+.contact-hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 740px;
+}
+
+.contact-eyebrow {
+    color: var(--color-acento);
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 16px;
+}
+
+.contact-hero h1 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(3.8rem, 10vw, 7.5rem);
+    line-height: 0.95;
+    letter-spacing: -4px;
+    margin-bottom: 24px;
+}
+
+.contact-hero h1 span,
+.contact-details h2 span,
+.contact-form-wrapper h2 span {
+    color: var(--color-acento);
+}
+
+.contact-intro {
+    max-width: 560px;
+    color: var(--texto-secundario);
+    line-height: 1.9;
+    font-size: 1rem;
+}
+
+.contact-hero-decoration {
+    position: absolute;
+    right: 8%;
+    top: 50%;
+    transform: translateY(-50%) rotate(-10deg);
+    color: rgba(56, 189, 248, 0.07);
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(14rem, 28vw, 26rem);
+    font-weight: 800;
+    line-height: 1;
+    user-select: none;
+}
+
+/* --- SECCIÓN PRINCIPAL FLEXBOX --- */
+
+.contact-section {
+    padding: 95px 8%;
+    background-color: var(--bg-principal);
+}
+
+.contact-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 6%;
+}
+
+/* --- COLUMNA IZQUIERDA: DATOS Y MAPA --- */
+
+.contact-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.contact-details h2,
+.contact-form-wrapper h2 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(2.1rem, 4vw, 3.3rem);
+    line-height: 1.08;
+    margin-bottom: 18px;
+}
+
+.contact-lead,
+.form-hint {
+    color: var(--texto-secundario);
+    line-height: 1.85;
+    font-size: 0.93rem;
+    margin-bottom: 32px;
+}
+
+.info-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.info-item {
+    padding: 20px 24px;
+    background-color: var(--bg-secundario);
+    border: 1px solid var(--borde-sutil);
+    border-left: 3px solid var(--color-acento);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.info-item:hover {
+    transform: translateX(6px);
+    border-color: var(--color-acento);
+}
+
+.info-label {
+    display: block;
+    color: var(--color-acento);
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 6px;
+}
+
+.info-item p {
+    color: var(--texto-principal);
+    font-size: 0.95rem;
+}
+
+.contact-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--texto-principal);
+    text-decoration: none;
+    font-size: 0.98rem;
+    font-weight: 600;
+    word-break: break-word;
+    transition: color 0.3s ease, gap 0.3s ease;
+}
+
+.contact-link:hover {
+    color: var(--color-acento);
+    gap: 14px;
+}
+
+/* Google Maps */
+.map-wrapper {
+    width: 100%;
+    border: 1px solid var(--borde-sutil);
+    overflow: hidden;
+    box-shadow: var(--sombra-cian);
+}
+
+.map-wrapper iframe {
+    display: block;
+    width: 100%;
+    height: 290px;
+    border: 0;
+    filter: invert(90%) hue-rotate(180deg) contrast(92%);
+}
+
+/* --- COLUMNA DERECHA: FORMULARIO --- */
+
+.contact-form-wrapper {
+    flex: 1.1;
+    min-width: 0;
+    padding: 40px;
+    background-color: var(--bg-secundario);
+    border: 1px solid var(--borde-sutil);
+    box-shadow: var(--sombra-cian);
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--texto-principal);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px 16px;
+    background-color: var(--bg-principal);
+    border: 2px solid var(--borde-sutil);
+    color: var(--texto-principal);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.95rem;
+    border-radius: 4px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.25s ease, background-color 0.3s ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: rgba(159, 179, 200, 0.55);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* Animación y estilo al recibir el foco (:focus) */
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--color-acento);
+    box-shadow: 0 0 16px rgba(56, 189, 248, 0.28);
+    transform: translateY(-2px);
+}
+
+/* --- VALIDACIÓN AUTOMÁTICA (:valid / :invalid) --- */
+
+.validation-msg {
+    font-size: 0.75rem;
+    color: var(--texto-secundario);
+    transition: color 0.3s ease;
+}
+
+/* Campo válido */
+.form-group input:valid,
+.form-group select:valid,
+.form-group textarea:valid {
+    border-color: #10B981;
+    background-color: rgba(16, 185, 129, 0.06);
+}
+
+.form-group input:valid + .validation-msg,
+.form-group select:valid + .validation-msg,
+.form-group textarea:valid + .validation-msg {
+    color: #34D399;
+}
+
+/* Campo inválido (cuando ya tiene contenido o tras interactuar) */
+.form-group input:not(:placeholder-shown):invalid,
+.form-group textarea:not(:placeholder-shown):invalid,
+.form-group input:user-invalid,
+.form-group select:user-invalid,
+.form-group textarea:user-invalid {
+    border-color: #F43F5E;
+    background-color: rgba(244, 63, 94, 0.08);
+}
+
+.form-group input:not(:placeholder-shown):invalid + .validation-msg,
+.form-group textarea:not(:placeholder-shown):invalid + .validation-msg,
+.form-group input:user-invalid + .validation-msg,
+.form-group select:user-invalid + .validation-msg,
+.form-group textarea:user-invalid + .validation-msg {
+    color: #FB7185;
+}
+
+/* Botón de envío */
+.btn-submit {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 16px 26px;
+    background-color: var(--color-acento);
+    color: var(--bg-principal);
+    border: 1px solid var(--color-acento);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+.btn-submit:hover {
+    background-color: transparent;
+    color: var(--color-acento);
+    transform: translateY(-3px);
+}
+
+.btn-submit:focus-visible {
+    outline: 3px solid var(--color-acento);
+    outline-offset: 4px;
+}
+
+/* Mensaje visual al enviar sin servidor (:target) */
+.form-confirmation {
+    display: none;
+    padding: 14px 18px;
+    background-color: rgba(16, 185, 129, 0.14);
+    border: 1px solid #10B981;
+    color: #34D399;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border-radius: 4px;
+}
+
+.form-confirmation:target {
+    display: block;
+}
+
+/* --- RESPONSIVE --- */
+
+@media (max-width: 960px) {
+    .contact-container {
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .contact-details,
+    .contact-form-wrapper {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .contact-hero {
+        min-height: 360px;
+        padding: 85px 6%;
+    }
+
+    .contact-hero h1 {
+        font-size: clamp(3.2rem, 15vw, 5.5rem);
+        letter-spacing: -3px;
+    }
+
+    .contact-hero-decoration {
+        display: none;
+    }
+
+    .contact-section {
+        padding: 75px 6%;
+    }
+
+    .contact-form-wrapper {
+        padding: 26px 20px;
+    }
+}
