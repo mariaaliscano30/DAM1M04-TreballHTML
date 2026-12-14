@@ -13,3 +13,6 @@ La página web recoge su trayectoria artística, su discografía principal (*Whe
 - HTML5
 - CSS3
 - Git & GitHub (flujo de trabajo con ramas, Issues y Pull Requests)
+
+## Enlace a la web publicada (Proxmox)
+- **URL del proyecto:** [http://[vuestra-url-de-proxmox]](https://maliscanoparra.ieti.site/grupomusical/index.html)
