@@ -1,0 +1,19 @@
+/* Página Conciertos - concerts.css */
+
+.concerts-hero {
+    position: relative;
+    min-height: 430px;
+    padding: 100px 8%;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 80% 30%, var(--bg-terciario) 0%, var(--bg-secundario) 38%, var(--bg-principal) 78%);
+    border-bottom: 1px solid var(--borde-sutil);
+}
+
+.concerts-hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 760px;
+}
