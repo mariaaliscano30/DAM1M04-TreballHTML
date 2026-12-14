@@ -122,3 +122,37 @@
     line-height: 1;
     user-select: none;
 }
+
+.tour-section {
+    padding: 95px 8%;
+    background-color: var(--bg-principal);
+}
+
+.tour-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 35px;
+    margin-bottom: 45px;
+}
+
+.tour-eyebrow {
+    color: var(--color-acento);
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 14px;
+}
+
+.tour-heading h2 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(2.5rem, 5.5vw, 4.5rem);
+    line-height: 1.02;
+}
+
+.tour-description {
+    max-width: 360px;
+    color: var(--texto-secundario);
+    line-height: 1.8;
+    font-size: 0.9rem;
+}
