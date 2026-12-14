@@ -235,3 +235,19 @@
     line-height: 1.85;
     font-size: 0.95rem;
 }
+
+#slide-1:checked ~ .carousel-viewport .carousel-track {
+    transform: translateX(0%);
+}
+
+#slide-2:checked ~ .carousel-viewport .carousel-track {
+    transform: translateX(-25%);
+}
+
+#slide-3:checked ~ .carousel-viewport .carousel-track {
+    transform: translateX(-50%);
+}
+
+#slide-4:checked ~ .carousel-viewport .carousel-track {
+    transform: translateX(-75%);
+}
