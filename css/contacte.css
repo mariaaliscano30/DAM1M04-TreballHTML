@@ -1,0 +1,59 @@
+act-hero {
+    position: relative;
+    min-height: 400px;
+    padding: 95px 8%;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 80% 30%, var(--bg-terciario) 0%, var(--bg-secundario) 38%, var(--bg-principal) 78%);
+    border-bottom: 1px solid var(--borde-sutil);
+}
+
+.contact-hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 740px;
+}
+
+.contact-eyebrow {
+    color: var(--color-acento);
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 16px;
+}
+
+.contact-hero h1 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(3.8rem, 10vw, 7.5rem);
+    line-height: 0.95;
+    letter-spacing: -4px;
+    margin-bottom: 24px;
+}
+
+.contact-hero h1 span,
+.contact-details h2 span,
+.contact-form-wrapper h2 span {
+    color: var(--color-acento);
+}
+
+.contact-intro {
+    max-width: 560px;
+    color: var(--texto-secundario);
+    line-height: 1.9;
+    font-size: 1rem;
+}
+
+.contact-hero-decoration {
+    position: absolute;
+    right: 8%;
+    top: 50%;
+    transform: translateY(-50%) rotate(-10deg);
+    color: rgba(56, 189, 248, 0.07);
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(14rem, 28vw, 26rem);
+    font-weight: 800;
+    line-height: 1;
+    user-select: none;
+}
