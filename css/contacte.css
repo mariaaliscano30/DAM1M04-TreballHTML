@@ -155,3 +155,56 @@ act-hero {
     border: 0;
     filter: invert(90%) hue-rotate(180deg) contrast(92%);
 }
+
+.contact-form-wrapper {
+    flex: 1.1;
+    min-width: 0;
+    padding: 40px;
+    background-color: var(--bg-secundario);
+    border: 1px solid var(--borde-sutil);
+    box-shadow: var(--sombra-cian);
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--texto-principal);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px 16px;
+    background-color: var(--bg-principal);
+    border: 2px solid var(--borde-sutil);
+    color: var(--texto-principal);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.95rem;
+    border-radius: 4px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.25s ease, background-color 0.3s ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: rgba(159, 179, 200, 0.55);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
