@@ -68,3 +68,75 @@ act-hero {
     align-items: flex-start;
     gap: 6%;
 }
+
+.contact-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.contact-details h2,
+.contact-form-wrapper h2 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(2.1rem, 4vw, 3.3rem);
+    line-height: 1.08;
+    margin-bottom: 18px;
+}
+
+.contact-lead,
+.form-hint {
+    color: var(--texto-secundario);
+    line-height: 1.85;
+    font-size: 0.93rem;
+    margin-bottom: 32px;
+}
+
+.info-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.info-item {
+    padding: 20px 24px;
+    background-color: var(--bg-secundario);
+    border: 1px solid var(--borde-sutil);
+    border-left: 3px solid var(--color-acento);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.info-item:hover {
+    transform: translateX(6px);
+    border-color: var(--color-acento);
+}
+
+.info-label {
+    display: block;
+    color: var(--color-acento);
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 6px;
+}
+
+.info-item p {
+    color: var(--texto-principal);
+    font-size: 0.95rem;
+}
+
+.contact-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--texto-principal);
+    text-decoration: none;
+    font-size: 0.98rem;
+    font-weight: 600;
+    word-break: break-word;
+    transition: color 0.3s ease, gap 0.3s ease;
+}
+
+.contact-link:hover {
+    color: var(--color-acento);
+    gap: 14px;
+}
