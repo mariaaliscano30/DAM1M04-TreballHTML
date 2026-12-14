@@ -223,3 +223,16 @@ act-hero {
     color: var(--texto-secundario);
     transition: color 0.3s ease;
 }
+
+.form-group input:valid,
+.form-group select:valid,
+.form-group textarea:valid {
+    border-color: #10B981;
+    background-color: rgba(16, 185, 129, 0.06);
+}
+
+.form-group input:valid + .validation-msg,
+.form-group select:valid + .validation-msg,
+.form-group textarea:valid + .validation-msg {
+    color: #34D399;
+}
