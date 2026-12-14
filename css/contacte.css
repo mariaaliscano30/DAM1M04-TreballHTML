@@ -297,3 +297,39 @@ act-hero {
 .form-confirmation:target {
     display: block;
 }
+
+@media (max-width: 960px) {
+    .contact-container {
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .contact-details,
+    .contact-form-wrapper {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .contact-hero {
+        min-height: 360px;
+        padding: 85px 6%;
+    }
+
+    .contact-hero h1 {
+        font-size: clamp(3.2rem, 15vw, 5.5rem);
+        letter-spacing: -3px;
+    }
+
+    .contact-hero-decoration {
+        display: none;
+    }
+
+    .contact-section {
+        padding: 75px 6%;
+    }
+
+    .contact-form-wrapper {
+        padding: 26px 20px;
+    }
+}
