@@ -9,25 +9,25 @@
    </head>
 <body>
     <header class="site-header">
-    <a href="concerts.html" class="logo">
-      <span class="logo-simbolo">★</span> Billie Eilish
-    </a>
+        <a href="index.html" class="logo">
+            <span class="logo-simbolo">★</span> Billie Eilish
+        </a>
 
-    <input type="checkbox" id="menu-toggle" class="menu-checkbox" aria-label="Obrir menú">
-    <label for="menu-toggle" class="menu-btn">
-      <span></span>
-      <span></span>
-      <span></span>
-    </label>
+        <input type="checkbox" id="menu-toggle" class="menu-checkbox" aria-label="Abrir menú">
+        <label for="menu-toggle" class="menu-btn" aria-label="Abrir o cerrar menú">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
 
-    <nav class="main-nav">
-      <a href="index.html" class="active">Inici</a>
-      <a href="musica.html">Música</a>
-      <a href="historia.html">Historia</a>
-      <a href="concerts.html">Conciertos</a>
-      <a href="contacte.html">Contacto</a>
-    </nav>
-  </header>
+        <nav class="main-nav" aria-label="Navegación principal">
+            <a href="index.html">Inicio</a>
+            <a href="musica.html">Música</a>
+            <a href="historia.html">Historia</a>
+            <a href="concerts.html" class="active">Conciertos</a>
+            <a href="contacte.html">Contacto</a>
+        </nav>
+    </header>
   <main>
     <section class="concerts-hero">
             <div class="concerts-hero-content">
@@ -68,7 +68,7 @@
 
                 <input type="radio" name="tour-filter" id="concerts-soldout">
                 <label for="concerts-soldout">Agotados (2)</label>
-                <div class="concerts-list"></div>
+                <div class="concerts-list">
                 <article class="concert-card upcoming">
                         <div class="concert-date">
                             <span class="date-day">14</span>
@@ -153,7 +153,7 @@
                             <a href="contacte.html" class="btn-ticket">COMPRAR ENTRADAS <span>↗</span></a>
                         </div>
                     </article>
-                  </div>
+                </div>
             </div>
         </section>
         <section class="tour-vip-banner">
