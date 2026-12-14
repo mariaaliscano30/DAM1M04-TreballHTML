@@ -251,3 +251,43 @@
 #slide-4:checked ~ .carousel-viewport .carousel-track {
     transform: translateX(-75%);
 }
+
+.carousel-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.carousel-dot {
+    padding: 11px 20px;
+    background-color: var(--bg-principal);
+    border: 1px solid var(--borde-sutil);
+    color: var(--texto-secundario);
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.25s ease;
+}
+
+.carousel-dot:hover {
+    border-color: var(--color-acento);
+    color: var(--color-acento);
+    transform: translateY(-2px);
+}
+
+.css-carousel input[type="radio"]:focus-visible ~ .carousel-nav .carousel-dot {
+    outline: 2px solid var(--color-acento);
+    outline-offset: 2px;
+}
+
+#slide-1:checked ~ .carousel-nav label[for="slide-1"],
+#slide-2:checked ~ .carousel-nav label[for="slide-2"],
+#slide-3:checked ~ .carousel-nav label[for="slide-3"],
+#slide-4:checked ~ .carousel-nav label[for="slide-4"] {
+    background-color: var(--color-acento);
+    border-color: var(--color-acento);
+    color: var(--bg-principal);
+}
