@@ -363,3 +363,27 @@
 #concerts-soldout:checked ~ .concerts-list .upcoming {
     display: none;
 }
+
+.tour-vip-banner {
+    padding: 85px 8%;
+    background:
+        radial-gradient(ellipse at 20% 50%, var(--bg-terciario) 0%, var(--bg-secundario) 55%, var(--bg-principal) 95%);
+    border-top: 1px solid var(--borde-sutil);
+}
+
+.vip-content {
+    max-width: 680px;
+}
+
+.vip-content h2 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(2.2rem, 4.5vw, 3.6rem);
+    line-height: 1.08;
+    margin-bottom: 18px;
+}
+
+.vip-content > p:not(.tour-eyebrow) {
+    color: var(--texto-secundario);
+    line-height: 1.85;
+    margin-bottom: 26px;
+}
