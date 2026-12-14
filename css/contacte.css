@@ -1,4 +1,6 @@
-act-hero {
+/* Página Contacto - contacte.css */
+
+.contact-hero {
     position: relative;
     min-height: 400px;
     padding: 95px 8%;
@@ -58,6 +60,8 @@ act-hero {
     user-select: none;
 }
 
+/* --- SECCIÓN PRINCIPAL FLEXBOX --- */
+
 .contact-section {
     padding: 95px 8%;
     background-color: var(--bg-principal);
@@ -68,6 +72,8 @@ act-hero {
     align-items: flex-start;
     gap: 6%;
 }
+
+/* --- COLUMNA IZQUIERDA: DATOS Y MAPA --- */
 
 .contact-details {
     flex: 1;
@@ -141,6 +147,7 @@ act-hero {
     gap: 14px;
 }
 
+/* Google Maps */
 .map-wrapper {
     width: 100%;
     border: 1px solid var(--borde-sutil);
@@ -155,6 +162,8 @@ act-hero {
     border: 0;
     filter: invert(90%) hue-rotate(180deg) contrast(92%);
 }
+
+/* --- COLUMNA DERECHA: FORMULARIO --- */
 
 .contact-form-wrapper {
     flex: 1.1;
@@ -209,6 +218,7 @@ act-hero {
     min-height: 120px;
 }
 
+/* Animación y estilo al recibir el foco (:focus) */
 .form-group input:focus,
 .form-group select:focus,
 .form-group textarea:focus {
@@ -218,12 +228,15 @@ act-hero {
     transform: translateY(-2px);
 }
 
+/* --- VALIDACIÓN AUTOMÁTICA (:valid / :invalid) --- */
+
 .validation-msg {
     font-size: 0.75rem;
     color: var(--texto-secundario);
     transition: color 0.3s ease;
 }
 
+/* Campo válido */
 .form-group input:valid,
 .form-group select:valid,
 .form-group textarea:valid {
@@ -237,6 +250,7 @@ act-hero {
     color: #34D399;
 }
 
+/* Campo inválido (cuando ya tiene contenido o tras interactuar) */
 .form-group input:not(:placeholder-shown):invalid,
 .form-group textarea:not(:placeholder-shown):invalid,
 .form-group input:user-invalid,
@@ -254,6 +268,7 @@ act-hero {
     color: #FB7185;
 }
 
+/* Botón de envío */
 .btn-submit {
     display: inline-flex;
     align-items: center;
@@ -283,6 +298,7 @@ act-hero {
     outline-offset: 4px;
 }
 
+/* Mensaje visual al enviar sin servidor (:target) */
 .form-confirmation {
     display: none;
     padding: 14px 18px;
@@ -297,6 +313,8 @@ act-hero {
 .form-confirmation:target {
     display: block;
 }
+
+/* --- RESPONSIVE --- */
 
 @media (max-width: 960px) {
     .contact-container {
