@@ -253,3 +253,21 @@ act-hero {
 .form-group textarea:user-invalid + .validation-msg {
     color: #FB7185;
 }
+
+.btn-submit {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 16px 26px;
+    background-color: var(--color-acento);
+    color: var(--bg-principal);
+    border: 1px solid var(--color-acento);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
