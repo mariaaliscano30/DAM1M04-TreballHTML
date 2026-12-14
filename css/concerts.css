@@ -199,3 +199,116 @@
     border-color: var(--color-acento);
     color: var(--bg-principal);
 }
+
+.concerts-list {
+    width: 100%;
+    margin-top: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.concert-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    padding: 26px 32px;
+    background-color: var(--bg-secundario);
+    border: 1px solid var(--borde-sutil);
+    border-left: 4px solid var(--color-acento);
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease;
+    animation: fadeSlideIn 0.5s ease both;
+}
+
+.concert-card:hover {
+    transform: translateX(8px);
+    border-color: var(--color-acento);
+    box-shadow: var(--sombra-cian);
+}
+
+/* Bloque de fecha */
+.concert-date {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 110px;
+    padding-right: 24px;
+    border-right: 1px solid var(--borde-sutil);
+}
+
+.date-day {
+    font-family: 'Syne', sans-serif;
+    font-size: 2.4rem;
+    font-weight: 800;
+    line-height: 1;
+    color: var(--texto-principal);
+}
+
+.date-month {
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: var(--color-acento);
+    margin-top: 6px;
+}
+
+/* Bloque de ciudad y recinto */
+.concert-info {
+    flex: 1;
+}
+
+.concert-status {
+    display: inline-block;
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    padding: 4px 10px;
+    margin-bottom: 10px;
+    border-radius: 3px;
+}
+
+.concert-status.available {
+    background-color: rgba(56, 189, 248, 0.14);
+    color: var(--color-acento);
+    border: 1px solid rgba(56, 189, 248, 0.4);
+}
+
+.concert-info h3 {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.45rem;
+    margin-bottom: 4px;
+}
+
+.concert-venue {
+    color: var(--texto-secundario);
+    font-size: 0.9rem;
+}
+
+/* Botón de entradas */
+.btn-ticket {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 22px;
+    background-color: var(--color-acento);
+    color: var(--bg-principal);
+    border: 1px solid var(--color-acento);
+    text-decoration: none;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+.btn-ticket:hover {
+    background-color: transparent;
+    color: var(--color-acento);
+    transform: translateY(-3px);
+}
+
+.btn-ticket:focus-visible {
+    outline: 3px solid var(--color-acento);
+    outline-offset: 4px;
+}
