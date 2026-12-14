@@ -217,3 +217,9 @@ act-hero {
     box-shadow: 0 0 16px rgba(56, 189, 248, 0.28);
     transform: translateY(-2px);
 }
+
+.validation-msg {
+    font-size: 0.75rem;
+    color: var(--texto-secundario);
+    transition: color 0.3s ease;
+}
