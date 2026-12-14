@@ -312,3 +312,45 @@
     outline: 3px solid var(--color-acento);
     outline-offset: 4px;
 }
+
+.concert-card.soldout {
+    background-color: rgba(16, 43, 76, 0.45);
+    border-left-color: #F43F5E;
+    opacity: 0.85;
+}
+
+.concert-card.soldout:hover {
+    transform: translateX(4px);
+    border-color: #F43F5E;
+    box-shadow: 0 0 20px rgba(244, 63, 94, 0.18);
+}
+
+.concert-card.soldout .date-day,
+.concert-card.soldout h3 {
+    color: var(--texto-secundario);
+    text-decoration: line-through;
+    text-decoration-color: rgba(244, 63, 94, 0.6);
+}
+
+.concert-card.soldout .date-month {
+    color: #FB7185;
+}
+
+.concert-status.sold {
+    background-color: rgba(244, 63, 94, 0.16);
+    color: #FB7185;
+    border: 1px solid rgba(244, 63, 94, 0.45);
+}
+
+.btn-ticket.disabled {
+    background-color: transparent;
+    color: #FB7185;
+    border-color: rgba(244, 63, 94, 0.45);
+    cursor: not-allowed;
+    user-select: none;
+}
+
+.btn-ticket.disabled:hover {
+    transform: none;
+    color: #FB7185;
+}
